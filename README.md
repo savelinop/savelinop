@@ -6,13 +6,13 @@ Computer Science Student | Software Developer | Cybersecurity Enthusiast
 </h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU-USUARIO">
+  <a href="https://www.linkedin.com/in/savelino/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:TU-CORREO">
+  <a href="mailto:avelinosteven2004@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contactar-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/TU-USUARIO">
+  <a href="https://github.com/savelinop">
     <img src="https://img.shields.io/badge/GitHub-Perfil-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
